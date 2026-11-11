@@ -2,26 +2,24 @@
 
 #include "mycomplex.h"
 
-using namespace std;
-
 int main() {
     // Тестирование класса комплексных чисел.
-    Complex A;
-    Complex B(-4);
-    Complex C(23.0, 45.9);
-    cout << A << "," << B << "," << C << endl;
-    A = B + C;
-    cout << "A=B+C,A=" << A << endl;
+    Complex a;
+    Complex b(-4);
+    Complex c(23.0, 45.9);
+    std::cout << a << "," << b << "," << c << std::endl;
+    a = b + c;
+    std::cout << "A=B+C,A=" << a << std::endl;
 
-    Complex M = B - C;
-    cout << "M = B - C, M = " << M << endl;
-    cout << "M*A=" << M * A << endl;
-    cout << "M/4.45=" << M / 4.45 << endl;
+    Complex m = b - c;
+    std::cout << "M = B - C, M = " << m << std::endl;
+    std::cout << "M*A=" << m * a << std::endl;
+    std::cout << "M/4.45=" << m / 4.45 << std::endl;
 
-    Complex D;
-    cout << "Enter complex number D = ";
-    cin >> D;
-    A += C + D;
-    cout << "D = " << D << "\nA = " << A << endl;
+    Complex d;
+    std::cout << "Enter complex number D = ";
+    std::cin >> d;
+    a += c + d;
+    std::cout << "D = " << d << "\nA = " << a << std::endl;
     return 0;
 }
