@@ -1,0 +1,7 @@
+app
+app.exe
+*.exe
+*.o
+*.txt
+check_const
+check_compare
