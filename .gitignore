@@ -5,3 +5,8 @@ app.exe
 *.txt
 check_const
 check_compare
+
+# Сгенерированная документация Doxygen (практика 7)
+html/
+latex/
+doxygen.log
